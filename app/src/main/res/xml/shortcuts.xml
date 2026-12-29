@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_widget_sound_monitor"
+        android:shortcutId="open_sound_monitor"
+        android:shortcutLongLabel="@string/shortcut_sound_monitor_long"
+        android:shortcutShortLabel="@string/shortcut_sound_monitor_short">
+        <intent
+            android:action="com.example.widget.ACTION_SOUND_MONITOR"
+            android:targetClass="com.example.MainActivity"
+            android:targetPackage="com.example" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_widget_mic"
+        android:shortcutId="toggle_sound_monitor"
+        android:shortcutLongLabel="@string/shortcut_toggle_monitor_long"
+        android:shortcutShortLabel="@string/shortcut_toggle_monitor_short">
+        <intent
+            android:action="com.example.widget.ACTION_TOGGLE_SOUND_MONITOR"
+            android:targetClass="com.example.MainActivity"
+            android:targetPackage="com.example" />
+    </shortcut>
+</shortcuts>

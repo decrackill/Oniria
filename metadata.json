@@ -1,0 +1,6 @@
+{
+  "name": "Oniria",
+  "description": "Diario de sueños nocturno en español, offline-first con Room y tema oscuro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

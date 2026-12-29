@@ -1,0 +1,34 @@
+<resources>
+    <color name="night_bg">#0B0E18</color>
+
+    <!-- Dark nocturnal observatory palette matching Color.kt -->
+    <color name="widget_bg_start">#0E1324</color>
+    <color name="widget_bg_end">#19213E</color>
+    <color name="widget_bg_stroke">#334166</color>
+
+    <color name="widget_tile_bg">#1D263D</color>
+    <color name="widget_tile_stroke">#334166</color>
+
+    <color name="widget_dictate_bg">#163D47</color>
+    <color name="widget_dictate_stroke">#557ED6DF</color>
+    <color name="widget_dictate_text">#C8F5FA</color>
+
+    <color name="widget_monitor_active_bg">#1A5A66</color>
+    <color name="widget_monitor_active_stroke">#7ED6DF</color>
+    <color name="widget_monitor_active_text">#EEF1FA</color>
+
+    <color name="widget_status_bg">#151C2E</color>
+    <color name="widget_status_stroke">#26314E</color>
+
+    <color name="widget_text_primary">#EEF1FA</color>
+    <color name="widget_text_secondary">#AEB8D4</color>
+
+    <color name="widget_icon_lavender">#C5B4FF</color>
+    <color name="widget_icon_cyan">#7ED6DF</color>
+    <color name="widget_icon_gold">#F4C97A</color>
+    <color name="widget_icon_active">#EEF1FA</color>
+    <color name="widget_icon_lock">#AEB8D4</color>
+
+    <color name="widget_badge_bg">#26314E</color>
+    <color name="widget_badge_stroke">#334166</color>
+</resources>
